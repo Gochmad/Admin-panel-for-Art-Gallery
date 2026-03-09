@@ -1,0 +1,5 @@
+{
+  "name": "Art Gallery Admin Panel",
+  "description": "Admin panel for managing gallery artworks, news, and history.",
+  "requestFramePermissions": []
+}
